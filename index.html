@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sandhya Peddi builds cloud services, data pipelines, and AI systems that hold up in production, and leads the projects around them." />
+    <meta name="theme-color" content="#06070b" />
+    <title>Sandhya Peddi | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shooting-stars" aria-hidden="true">
+      <span class="shooting-star shooting-star--1"></span>
+      <span class="shooting-star shooting-star--2"></span>
+      <span class="shooting-star shooting-star--3"></span>
+    </div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="topbar__name" href="#home">Sandhya Peddi</a>
+        <nav class="env-nav" aria-label="Visual environment">
+          <span class="env-nav__label">environment</span>
+          <div class="env-nav__group" role="group" aria-label="Choose environment">
+            <button class="env-pill is-active" data-environment="night-sky" type="button" aria-pressed="true">Aurora</button>
+            <button class="env-pill" data-environment="ledger" type="button">Ledger</button>
+            <button class="env-pill" data-environment="terminal" type="button">Console</button>
+            <button class="env-pill" data-environment="editorial" type="button">Editorial</button>
+          </div>
+          <button class="env-automorph is-active" id="automorph-toggle" type="button" aria-pressed="true">
+            <span class="env-automorph__label">auto-morph</span>
+            <span class="env-automorph__next" id="automorph-next">next ▸ Ledger</span>
+          </button>
+        </nav>
+      </header>
+
+      <main id="home" class="container">
+        <section class="hero">
+          <div class="hero__content">
+            <div class="hero__headline">
+              <h1 id="hero-title">Sandhya Peddi</h1>
+              <div class="hero__roles" aria-live="polite">
+                <span id="role-switcher">Software Engineer</span>
+              </div>
+            </div>
+            <div class="hero__summary">
+              <p class="hero__intro" id="hero-intro">I wear a lot of hats. I write code, build data pipelines, design systems, experiment with AI, lead projects, and figure things out when there isn’t a playbook.</p>
+              <div class="hero__links">
+                <a href="#about">Read more</a>
+                <a href="#contact">Let’s talk</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section">
+          <div class="section__head">
+            <span class="section__number">01</span>
+            <h2>Who I am</h2>
+          </div>
+          <div class="section__body">
+            <p>I grew up in India and did my Master’s in Computer Science at the University of Memphis. I’m very interested in learning new things and exploring new ways of doing them. Today I’m a Software Engineer at MAQ Software, where the work spans the whole range: writing the code, designing the system, leading the project, and standing in front of the customer to show it working.</p>
+            <p>Most of what I build is around making AI useful beyond the demo. I’m drawn to systems that have to reason, interact with other systems, and make decisions in the real world, and to the engineering underneath that makes those systems possible. I like taking new technology apart, understanding where it breaks, and figuring out how to turn it into something dependable without losing what made it interesting in the first place.</p>
+            <p>I move between roles because I’ve had to: hands-on engineer, solutions architect, project lead. Some days I’m deep in the code; other days I’m thinking about architecture, working through a problem with a customer, or helping a team decide what to build next. I care most about the decisions that aren’t always visible: the boundaries, tradeoffs, and small details that determine whether a system actually holds up.</p>
+          </div>
+        </section>
+
+        <section id="experience" class="section">
+          <div class="section__head">
+            <span class="section__number">02</span>
+            <h2>Work experience</h2>
+          </div>
+          <p class="section__tagline">Where I’ve worked, most recent first.</p>
+          <div class="section__body">
+            <article class="entry">
+              <div class="entry__header"><h3>Software Engineer &amp; Data Engineer</h3><span>Jan 2025 – Present</span></div>
+              <p class="entry__company">MAQ Software · Bellevue, WA</p>
+            </article>
+            <article class="entry">
+              <div class="entry__header"><h3>Software Engineer Intern &amp; Data Operations Engineer Intern</h3><span>May 2024 – Aug 2024</span></div>
+              <p class="entry__company">MAQ Software · Bellevue, WA</p>
+            </article>
+            <article class="entry">
+              <div class="entry__header"><h3>Software Engineer</h3><span>Dec 2020 – Dec 2022</span></div>
+              <p class="entry__company">MAQ Software · Hyderabad, India</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="section">
+          <div class="section__head">
+            <span class="section__number">03</span>
+            <h2>What I built</h2>
+          </div>
+          <div class="section__body projects-grid">
+            <article class="project"><h3>Event Platform Services</h3><p>ASP.NET Core microservices for registration, discovery, and recommendations serving 225K+ users. Kept API latency under 3 seconds with API Management, Redis caching, and multi-region deployment, secured with JWT and Key Vault and monitored with Application Insights.</p></article>
+            <article class="project"><h3>RAG Knowledge Assistant</h3><p>Retrieval-augmented generation on Azure OpenAI and Azure AI Search that cut manual knowledge curation by 60%.</p></article>
+            <article class="project"><h3>Engineering Agents</h3><p>MCP and LangGraph agents, with engineer review and testing, that cut PR overhead by 80%, automated 80% of Responsible AI testing, and automated 70% of a WPF-to-Angular migration.</p></article>
+            <article class="project"><h3>Fabric Data Pipelines</h3><p>PySpark and SQL pipelines in Microsoft Fabric across 30+ tables and 100K+ records, with data cleansing, key generation, and source-to-target validation.</p></article>
+            <article class="project"><h3>Automated Reporting</h3><p>Power BI and YAML-driven workflows that place dashboard visuals into PowerPoint, plus Power BI and Power Apps solutions with role-based access and optimized queries.</p></article>
+            <article class="project"><h3>SQL Server to Snowflake Migration</h3><p>Query extraction and transformation workflows with cross-source validation to catch discrepancies and keep migrated data consistent.</p></article>
+            <article class="project"><h3>Internal AI/ML Platform</h3><p>Azure backend for 8,000+ users: Java REST APIs that cut VM and Databricks setup from 30 minutes to 4, Terraform-built JupyterLab on AKS, and usage pipelines that cut monthly cloud spend by 18%.</p></article>
+            <article class="project"><h3>Fault-Tolerant Key-Value Store</h3><p>Sharded C++ store using Raft for linearizable consistency, chaos-tested for safety, liveness, and durability under network partitions and leader crashes.</p></article>
+            <article class="project"><h3>Pair Programming Platform</h3><p>Real-time collaboration platform with WebRTC video and a distributed, multi-language code execution service, built with Java, Spring Boot, and React.</p></article>
+            <article class="project"><h3>SQLite Sharding Evaluation</h3><p>Python sharding layer that routes queries across SQLite instances, benchmarked on execution time, transaction throughput, and scalability for OLTP and OLAP workloads.</p></article>
+          </div>
+        </section>
+
+        <section id="skills" class="section">
+          <div class="section__head">
+            <span class="section__number">04</span>
+            <h2>Skills</h2>
+          </div>
+          <div class="section__body certs-grid">
+            <div class="cert"><h4>Languages</h4><p>C#, Java, C++, Python, JavaScript, SQL, Bash, DAX, YAML</p></div>
+            <div class="cert"><h4>Backend &amp; frontend</h4><p>ASP.NET Core, Spring Boot, Node.js, REST APIs, GraphQL, microservices, React, Angular</p></div>
+            <div class="cert"><h4>Cloud &amp; infrastructure</h4><p>Azure App Service, Functions, API Management, Key Vault, AKS, Terraform, Docker</p></div>
+            <div class="cert"><h4>Data engineering</h4><p>ETL/ELT, data pipelines, data modeling, warehousing, data quality and validation</p></div>
+            <div class="cert"><h4>Data platforms</h4><p>Microsoft Fabric, Azure Databricks, Spark, PySpark, Spark SQL, Snowflake, Azure Synapse</p></div>
+            <div class="cert"><h4>Databases</h4><p>SQL Server, PostgreSQL, MySQL, SQLite, Redis</p></div>
+            <div class="cert"><h4>AI &amp; automation</h4><p>Azure OpenAI, Azure AI Search, RAG, MCP, LangGraph, GitHub Copilot, GitHub Actions, CI/CD</p></div>
+            <div class="cert"><h4>Analytics &amp; apps</h4><p>Power BI, Power Apps, Power Automate, Dynamics 365</p></div>
+            <div class="cert"><h4>Observability</h4><p>Application Insights, Log Analytics, Azure Monitor, automated alerting</p></div>
+            <div class="cert"><h4>Leadership</h4><p>Project leadership, requirements gathering, customer demos, code reviews, mentoring</p></div>
+          </div>
+        </section>
+
+        <section id="education" class="section">
+          <div class="section__head">
+            <span class="section__number">05</span>
+            <h2>Education</h2>
+          </div>
+          <div class="section__body">
+            <article class="entry">
+              <div class="entry__header"><h3>University of Memphis</h3><span>Jan 2023 – Dec 2024</span></div>
+              <p class="entry__company">M.S. in Computer Science · GPA 3.80/4.0 · Memphis, TN</p>
+            </article>
+            <article class="entry">
+              <div class="entry__header"><h3>Malla Reddy Engineering College</h3><span>Aug 2017 – May 2021</span></div>
+              <p class="entry__company">B.Tech in Computer Science · GPA 8.52/10 · Hyderabad, India</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact" class="footer container">
+        <p class="footer__lead">Currently shipping. <em>Always reachable.</em></p>
+        <div class="footer__links">
+          <a href="mailto:sandypeddi2320@gmail.com">sandypeddi2320@gmail.com</a>
+        </div>
+        <p class="footer__meta">© <span id="year"></span> Sandhya Peddi · Bellevue / open to conversations</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
