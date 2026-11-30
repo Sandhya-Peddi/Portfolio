@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-env="aurora">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#06070b">
+<meta name="description" content="Sandhya Peddi builds cloud services, data pipelines, and AI systems that hold up in production, and leads the projects around them.">
+<title>Sandhya Peddi | Software Engineer</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+/* Environments */
+[data-env="aurora"]{--bg:#06070b;--ink:#eef1fb;--mute:#97a0bd;--line:#232842;--panel:#0d1020;--a:#7ee0c8;--b:#9b8cff;--hf:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--bf:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:14px;--hw:700;--glow:radial-gradient(60% 50% at 80% 0%,rgba(155,140,255,.28),transparent 70%),radial-gradient(50% 40% at 10% 20%,rgba(126,224,200,.18),transparent 70%)}
+[data-env="ledger"]{--bg:#f3efe3;--ink:#1d2a20;--mute:#5b6657;--line:#b9c3ae;--panel:#faf7ee;--a:#1f6b45;--b:#a2352b;--hf:"Iowan Old Style","Palatino Linotype",Georgia,serif;--bf:"Iowan Old Style","Palatino Linotype",Georgia,serif;--r:2px;--hw:700;--glow:repeating-linear-gradient(transparent 0 35px,rgba(31,107,69,.12) 35px 36px)}
+[data-env="console"]{--bg:#050805;--ink:#b6f5b6;--mute:#6fae6f;--line:#1c3a1c;--panel:#08110a;--a:#53ff7a;--b:#ffd24a;--hf:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--bf:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--r:0;--hw:700;--glow:repeating-linear-gradient(transparent 0 2px,rgba(83,255,122,.04) 2px 3px)}
+[data-env="editorial"]{--bg:#fbfaf7;--ink:#111;--mute:#555;--line:#d9d6cf;--panel:#fff;--a:#d6322b;--b:#111;--hf:Georgia,"Times New Roman",serif;--bf:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:0;--hw:400;--glow:none}
+body{margin:0;background:var(--bg) var(--glow);background-attachment:fixed;color:var(--ink);font:17px/1.65 var(--bf);transition:background-color .6s,color .6s}
+a{color:var(--a)}a:focus-visible,button:focus-visible{outline:2px solid var(--b);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px 24px;padding-top:calc(14px + env(safe-area-inset-top,0px));background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font:var(--hw) 1.1rem var(--hf);color:var(--ink);text-decoration:none}
+.env{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.85rem;color:var(--mute)}
+.env button{background:none;border:1px solid var(--line);color:var(--mute);padding:4px 12px;border-radius:999px;font:inherit;cursor:pointer}
+.env button[aria-pressed="true"]{color:var(--bg);background:var(--a);border-color:var(--a)}
+.env .morph{border-style:dashed}
+.env .morph[aria-pressed="true"]{background:none;color:var(--a);border-color:var(--a);border-style:solid}
+.page{max-width:900px;margin:0 auto;padding:0 24px}
+.hero{padding:96px 0 72px}
+.hero h1{font:var(--hw) clamp(3rem,10vw,6rem)/1 var(--hf);margin:0 0 10px;letter-spacing:-.02em}
+.hero .role{font:600 1.2rem var(--hf);color:var(--a);margin:0 0 20px}
+.hero p{max-width:56ch;color:var(--mute);font-size:1.1rem}
+.btn{display:inline-block;padding:11px 22px;border-radius:var(--r);background:var(--a);color:var(--bg);text-decoration:none;font-weight:600;margin:8px 10px 0 0}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section>.n{color:var(--a);font:600 .9rem var(--hf)}
+h2{font:var(--hw) 2rem/1.2 var(--hf);margin:4px 0 20px}
+p{max-width:68ch}.lead{color:var(--mute)}
+.job{padding:22px 0;border-bottom:1px solid var(--line)}
+.job h3{margin:0;font:var(--hw) 1.25rem/1.3 var(--hf)}
+.meta{color:var(--mute);font-size:.93rem;margin:2px 0 12px}
+.job ul{margin:0;padding-left:20px}.job li{margin-bottom:8px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.card h3{margin:0 0 8px;font:var(--hw) 1.08rem/1.3 var(--hf)}
+.card p{margin:0 0 10px;font-size:.95rem;color:var(--mute)}
+.tags{font-size:.82rem;color:var(--a)}
+.skills{margin:0}.skills div{display:grid;grid-template-columns:180px 1fr;gap:16px;border-top:1px solid var(--line);padding:10px 0}
+.skills dt{font-weight:600}.skills dd{margin:0;color:var(--mute)}
+.edu{margin-bottom:16px}.edu strong{font:var(--hw) 1.1rem var(--hf)}
+footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);font-size:.9rem}
+@media (max-width:640px){.hero{padding:56px 0 40px}.skills div{grid-template-columns:1fr;gap:2px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home">Sandhya Peddi</a>
+  <div class="env" role="group" aria-label="Environment">
+    <span>environment</span>
+    <button type="button" data-env="aurora">Aurora</button>
+    <button type="button" data-env="ledger">Ledger</button>
+    <button type="button" data-env="console">Console</button>
+    <button type="button" data-env="editorial">Editorial</button>
+    <button type="button" class="morph" id="morph" aria-pressed="true">auto-morph next ▸ <span id="next">Ledger</span></button>
+  </div>
+</header>
+
+<div class="page">
+<div class="hero" id="home">
+  <h1>Sandhya Peddi</h1>
+  <div class="role">Software Engineer</div>
+  <p>I wear a lot of hats. I write code, build data pipelines, design systems, experiment with AI, lead projects, and figure things out when there isn’t a playbook.</p>
+  <a class="btn" href="#about">Read more</a><a class="btn alt" href="#contact">Let’s talk</a>
+</div>
+
+<section id="about">
+  <span class="n">01</span>
+  <h2>Who I am</h2>
+  <p>I grew up in India and did my Master’s in Computer Science at the University of Memphis. I’m very interested in learning new things and exploring new ways of doing them. Today I’m a Software Engineer at MAQ Software, where the work spans the whole range: writing the code, designing the system, leading the project, and standing in front of the customer to show it working.</p>
+  <p>Most of what I build is around making AI useful beyond the demo. I’m drawn to systems that have to reason, interact with other systems, and make decisions in the real world, and to the engineering underneath that makes those systems possible. I like taking new technology apart, understanding where it breaks, and figuring out how to turn it into something dependable without losing what made it interesting in the first place.</p>
+  <p>I move between roles because I’ve had to: hands-on engineer, solutions architect, project lead. Some days I’m deep in the code; other days I’m thinking about architecture, working through a problem with a customer, or helping a team decide what to build next. I care most about the decisions that aren’t always visible: the boundaries, tradeoffs, and small details that determine whether a system actually holds up.</p>
+</section>
+
+<section id="experience">
+  <span class="n">02</span>
+  <h2>Work experience</h2>
+  <p class="lead">Where I’ve worked, most recent first.</p>
+  <div class="job">
+    <h3>Software Engineer &amp; Data Engineer</h3>
+    <div class="meta">Jan 2025 – Present · MAQ Software · Bellevue, WA</div>
+    <ul>
+      <li>Built ASP.NET Core microservices on Azure App Service, Functions, and Databricks for an event platform serving 225K+ users, bringing API latency under 3 seconds with API Management, Redis caching, and multi-region deployment.</li>
+      <li>Owned the design of registration, discovery, and recommendation services, and worked with product, data, and security teams to align API contracts.</li>
+      <li>Secured production services with JWT and Key Vault, set up monitoring and alerting with Application Insights and Log Analytics, and took part in on-call and incident response.</li>
+      <li>Built RAG solutions with Azure OpenAI and Azure AI Search, cutting manual knowledge curation by 60%.</li>
+      <li>Built engineering agents with MCP and LangGraph, with engineer review and testing: 80% less PR overhead, 80% of Responsible AI testing automated, and 70% of a WPF-to-Angular migration automated.</li>
+      <li>Built Microsoft Fabric pipelines with PySpark and SQL across 30+ tables and 100K+ records, with data cleansing, key generation, and source-to-target validation.</li>
+      <li>Used GitHub Copilot to automate notebooks, Power BI reports, and Power Apps, and an MCP server to work with Power Apps.</li>
+      <li>Delivered Power BI and Power Apps solutions with role-based access and optimized queries, turning stakeholder requirements into technical implementations.</li>
+      <li>Designed an automated reporting solution with Power BI and YAML-driven workflows that places dashboard visuals into PowerPoint, cutting manual report prep.</li>
+      <li>Led code and PR reviews and mentored junior engineers through pairing and design walkthroughs.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Software Engineer Intern &amp; Data Operations Engineer Intern</h3>
+    <div class="meta">May 2024 – Aug 2024 · MAQ Software · Bellevue, WA</div>
+    <ul>
+      <li>Built Fabric pipelines with PySpark and SQL across 30+ tables and 100K+ records, covering cleansing, key generation, and source-to-target validation.</li>
+      <li>Developed query extraction and transformation workflows for a SQL Server-to-Snowflake migration, with cross-source validation to catch discrepancies.</li>
+      <li>Optimized Power BI data workflows, built data models for reporting, and delivered Power Apps solutions with role-based access.</li>
+      <li>Supported Microsoft Dynamics 365 data implementations through technical testing and troubleshooting.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Software Engineer</h3>
+    <div class="meta">Dec 2020 – Dec 2022 · MAQ Software · Hyderabad, India</div>
+    <ul>
+      <li>Built Azure backend services for an internal AI/ML platform supporting 8,000+ users, including REST APIs on the Azure SDK for Java that cut VM and Databricks setup from 30 minutes to 4.</li>
+      <li>Provisioned Dockerized JupyterLab environments on AKS with Terraform, supporting 2x user growth.</li>
+      <li>Built ML deployment telemetry pipelines and dashboards with React, GraphQL, and Azure Monitor, plus Node.js/PostgreSQL pipelines that reduced monthly cloud spend by 18%.</li>
+      <li>Engineered SQL and DAX models for Power BI and automated reporting with Power Apps and Power Automate, improving efficiency by 30%.</li>
+      <li>Designed data validation and transformation logic for Power Apps, partnered with clients on requirements, and mentored new team members.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="work">
+  <span class="n">03</span>
+  <h2>What I built</h2>
+  <div class="grid">
+    <article class="card"><h3>Event Platform Services</h3><p>Registration, discovery, and recommendation microservices for 225K+ users, kept under 3 seconds with API Management, Redis, and multi-region deployment.</p><div class="tags">ASP.NET Core · Azure · Redis · Databricks</div></article>
+    <article class="card"><h3>RAG Knowledge Assistant</h3><p>Retrieval-augmented generation on Azure OpenAI and Azure AI Search that cut manual knowledge curation by 60%.</p><div class="tags">Azure OpenAI · Azure AI Search · RAG</div></article>
+    <article class="card"><h3>Engineering Agents</h3><p>MCP and LangGraph agents, with engineer review and testing, that cut PR overhead by 80% and automated Responsible AI testing and a WPF-to-Angular migration.</p><div class="tags">MCP · LangGraph · GitHub Copilot</div></article>
+    <article class="card"><h3>Fabric Data Pipelines</h3><p>PySpark and SQL pipelines across 30+ tables and 100K+ records with cleansing, key generation, and source-to-target validation.</p><div class="tags">Microsoft Fabric · PySpark · SQL</div></article>
+    <article class="card"><h3>Automated Reporting</h3><p>Power BI and YAML-driven workflows that drop dashboard visuals into PowerPoint, plus Power Apps with role-based access.</p><div class="tags">Power BI · Power Apps · YAML</div></article>
+    <article class="card"><h3>SQL Server to Snowflake Migration</h3><p>Query extraction, transformation, and cross-source validation to keep migrated data consistent.</p><div class="tags">Snowflake · SQL Server</div></article>
+    <article class="card"><h3>Internal AI/ML Platform</h3><p>Java REST APIs that cut provisioning from 30 minutes to 4, Terraform-built JupyterLab on AKS, and usage pipelines that saved 18% in cloud spend.</p><div class="tags">Java · AKS · Terraform · GraphQL</div></article>
+    <article class="card"><h3>Fault-Tolerant Key-Value Store</h3><p>Sharded, Raft-based store with linearizable consistency, chaos-tested under network partitions and leader crashes.</p><div class="tags">C++ · Raft</div></article>
+    <article class="card"><h3>Pair Programming Platform</h3><p>Real-time collaboration with WebRTC video and a distributed, multi-language code execution service.</p><div class="tags">Java · Spring Boot · React</div></article>
+    <article class="card"><h3>SQLite Sharding Evaluation</h3><p>Python sharding layer across SQLite instances, benchmarked for OLTP/OLAP execution time, throughput, and scalability.</p><div class="tags">Python · SQL · SQLite</div></article>
+  </div>
+</section>
+
+<section id="skills">
+  <span class="n">04</span>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>C#, Java, C++, Python, JavaScript, SQL, Bash, DAX, YAML</dd></div>
+    <div><dt>Backend &amp; frontend</dt><dd>ASP.NET Core, Spring Boot, Node.js, REST APIs, GraphQL, microservices, React, Angular</dd></div>
+    <div><dt>Cloud &amp; infrastructure</dt><dd>Azure App Service, Functions, API Management, Key Vault, AKS, Terraform, Docker</dd></div>
+    <div><dt>Data engineering</dt><dd>ETL/ELT, pipelines, data modeling, warehousing, data quality and validation</dd></div>
+    <div><dt>Data platforms</dt><dd>Microsoft Fabric, Azure Databricks, Spark, PySpark, Snowflake, Azure Synapse</dd></div>
+    <div><dt>Databases</dt><dd>SQL Server, PostgreSQL, MySQL, SQLite, Redis</dd></div>
+    <div><dt>AI &amp; automation</dt><dd>Azure OpenAI, Azure AI Search, RAG, MCP, LangGraph, GitHub Copilot, GitHub Actions, CI/CD</dd></div>
+    <div><dt>Analytics &amp; apps</dt><dd>Power BI, Power Apps, Power Automate, Dynamics 365</dd></div>
+    <div><dt>Observability</dt><dd>Application Insights, Log Analytics, Azure Monitor, automated alerting</dd></div>
+    <div><dt>Leadership</dt><dd>Project leadership, requirements gathering, customer demos, code reviews, mentoring</dd></div>
+  </dl>
+</section>
+
+<section id="education">
+  <span class="n">05</span>
+  <h2>Education</h2>
+  <div class="edu"><strong>University of Memphis</strong><div class="meta">M.S. in Computer Science · GPA 3.80/4.0 · Jan 2023 – Dec 2024</div></div>
+  <div class="edu"><strong>Malla Reddy Engineering College</strong><div class="meta">B.Tech in Computer Science · GPA 8.52/10 · Aug 2017 – May 2021</div></div>
+</section>
+
+<footer id="contact">
+  <p>Currently shipping. Always reachable.</p>
+  <p><a href="mailto:sandypeddi2320@gmail.com">sandypeddi2320@gmail.com</a></p>
+  <p>© Sandhya Peddi · Bellevue, WA / open to conversations</p>
+</footer>
+</div>
+
+<script>
+(function(){
+var envs=['aurora','ledger','console','editorial'],names={aurora:'Aurora',ledger:'Ledger',console:'Console',editorial:'Editorial'};
+var root=document.documentElement,morph=document.getElementById('morph'),nextEl=document.getElementById('next'),btns=document.querySelectorAll('.env button[data-env]');
+var cur=0,timer=null,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function set(i){cur=i;var e=envs[i];root.setAttribute('data-env',e);
+btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.env===e))});
+nextEl.textContent=names[envs[(i+1)%envs.length]];
+var m=document.querySelector('meta[name="theme-color"]');
+if(m)m.setAttribute('content',getComputedStyle(document.body).backgroundColor)}
+function run(){clearInterval(timer);if(auto)timer=setInterval(function(){set((cur+1)%envs.length)},7000);morph.setAttribute('aria-pressed',String(auto))}
+btns.forEach(function(b){b.addEventListener('click',function(){auto=false;set(envs.indexOf(b.dataset.env));run()})});
+morph.addEventListener('click',function(){auto=!auto;if(auto)set((cur+1)%envs.length);run()});
+set(0);run();
+})();
+</script>
+</body>
+</html>
